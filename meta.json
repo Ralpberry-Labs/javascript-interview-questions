@@ -1,0 +1,26 @@
+{
+  "description": "JavaScript interview questions and answers with runnable, tested code: closures, this, hoisting, prototypes, event loop, promises, async/await, coercion, ES2026 features, and coding tasks like debounce, throttle, Promise.all and deep clone.",
+  "topics": [
+    "javascript",
+    "javascript-interview-questions",
+    "interview-questions",
+    "frontend-interview",
+    "coding-interview",
+    "interview-preparation",
+    "event-loop",
+    "closures",
+    "promises",
+    "async-await",
+    "ecmascript",
+    "es2026",
+    "nodejs",
+    "interview",
+    "react",
+    "html",
+    "interview-practice",
+    "python",
+    "programming",
+    "computer-science"
+  ],
+  "pages": true
+}

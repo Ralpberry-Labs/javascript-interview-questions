@@ -1,0 +1,12 @@
+{
+  "name": "javascript-interview-questions",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Runnable solutions for the JavaScript interview questions in README.md",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}

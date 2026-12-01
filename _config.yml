@@ -1,0 +1,6 @@
+title: "JavaScript Interview Questions and Answers: 2027 Edition With Runnable Code"
+description: "JavaScript interview questions and answers with runnable, tested code: closures, this, hoisting, prototypes, event loop, promises, async/await, coercion, ES2026 features, and coding tasks like debounce, throttle, Promise.all and deep clone."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
